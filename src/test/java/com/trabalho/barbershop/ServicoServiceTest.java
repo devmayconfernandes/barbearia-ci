@@ -34,7 +34,7 @@ class ServicoServiceTest {
 
         // ARRANGE
         ServicoRequestDTO dto = new ServicoRequestDTO();
-        dto.setNome("Corte masculino");
+        dto.setNome("Barba");
         dto.setDescricao("Corte tradicional");
         dto.setPreco(40.0);
         dto.setDuracao(30);
@@ -56,7 +56,7 @@ class ServicoServiceTest {
 
         // ASSERT
         assertThat(response).isNotNull();
-        assertThat(response.getNome()).isEqualTo("Corte masculino");
+        assertThat(response.getNome()).isEqualTo("Barba");
     }
 
     @Test
@@ -64,10 +64,10 @@ class ServicoServiceTest {
 
         // ARRANGE
         ServicoRequestDTO dto = new ServicoRequestDTO();
-        dto.setNome("Corte masculino");
+        dto.setNome("Barba");
 
         Servico servico = new Servico();
-        servico.setNome("Corte masculino");
+        servico.setNome("Barba");
 
         when(repository.findByNome(dto.getNome())).thenReturn(Optional.of(servico));
 
