@@ -34,7 +34,7 @@ class ServicoServiceTest {
 
         // ARRANGE
         ServicoRequestDTO dto = new ServicoRequestDTO();
-        dto.setNome("Barba");
+        dto.setNome("Corte masculino");
         dto.setDescricao("Corte tradicional");
         dto.setPreco(40.0);
         dto.setDuracao(30);
@@ -64,10 +64,10 @@ class ServicoServiceTest {
 
         // ARRANGE
         ServicoRequestDTO dto = new ServicoRequestDTO();
-        dto.setNome("Barba");
+        dto.setNome("Corte masculino");
 
         Servico servico = new Servico();
-        servico.setNome("Barba");
+        servico.setNome("Corte masculino");
 
         when(repository.findByNome(dto.getNome())).thenReturn(Optional.of(servico));
 
